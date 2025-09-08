@@ -3,7 +3,7 @@ from . import views
 
 urlpatterns = [
         path('dumi', views.dumi, name='dumi'),
-        #path('testpage', views.testpage, name='testpage'),
+        path('testpage', views.testpage, name='testpage'),
         path('', views.index, name='index'),
 ]
 

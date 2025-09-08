@@ -3,12 +3,15 @@ from django.shortcuts import render
 # Create your views here.
 from django.http import HttpResponse
 def dumi(request):
-    return HttpResponse("dumi page")
+    content = "dumi page"
+    return HttpResponse(content)
 
-#def testpage(request):
-#    return HttpResponse(testpage.html)
+def testpage(request):
+    testpage = "demoapp/testpage.html"
+    return render(request, testpage)
 
 def index(request):
-    return HttpResponse("index view of demoapp")
+    content = "index view of demoapp"
+    return HttpResponse(content)
 
 
